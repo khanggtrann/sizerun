@@ -39,10 +39,10 @@ export default function HomePage() {
           Pre-alpha · building in public · v1 late January 2027
         </p>
         <div className="flex gap-4 text-xs">
-          <a href="https://github.com" className="text-gray-400 hover:text-gray-700 underline">
+          <a href="https://github.com/khanggtrann/sizerun" className="text-gray-400 hover:text-gray-700 underline">
             GitHub
           </a>
-          <a href="https://x.com" className="text-gray-400 hover:text-gray-700 underline">
+          <a href="https://x.com/ArronRowe8" className="text-gray-400 hover:text-gray-700 underline">
             X / Twitter
           </a>
         </div>
