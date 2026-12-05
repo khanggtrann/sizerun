@@ -1,3 +1,44 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/*
+  Design tokens — redefine these under a .light selector or
+  prefers-color-scheme: light to add a light theme later.
+*/
+:root {
+  --bg: #09090b;
+  --surface: #18181b;
+  --surface-raised: #27272a;
+  --border: rgba(255, 255, 255, 0.08);
+  --text: #fafafa;
+  --text-muted: #a1a1aa;
+  --text-subtle: #52525b;
+  --accent: #818cf8;
+  --accent-dim: rgba(129, 140, 248, 0.12);
+  --accent-border: rgba(129, 140, 248, 0.3);
+  --success: #4ade80;
+  --warning: #fbbf24;
+  --dot: rgba(255, 255, 255, 0.04);
+}
+
+/* Respect reduced-motion — no animation/transition needed in this sprint anyway */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+html {
+  background-color: var(--bg);
+}
+
+/* Subtle dot-grid applied to the body layer so the hero glow sits above it */
+body {
+  background-image: radial-gradient(circle, var(--dot) 1px, transparent 1px);
+  background-size: 20px 20px;
+  min-height: 100vh;
+}
