@@ -1,0 +1,23 @@
+{
+  "name": "sizerun",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "pnpm --filter @sizerun/demo dev",
+    "build": "pnpm --filter @sizerun/core build && pnpm --filter @sizerun/react build && pnpm --filter @sizerun/demo build",
+    "lint": "eslint . --ext .ts,.tsx",
+    "typecheck": "pnpm --filter @sizerun/core typecheck && pnpm --filter @sizerun/core build && pnpm --filter @sizerun/react typecheck && pnpm --filter @sizerun/demo typecheck",
+    "test": "pnpm --filter @sizerun/core test"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.5.0"
+  }
+}
